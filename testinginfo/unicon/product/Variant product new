@@ -1,0 +1,37 @@
+# Scenario: Variant Product Creation
+1. Navigate to the UniCon Live URL https://uni-stag-backend.cifapps.com/sso/prompt/login?logout=true
+2. Wait for the user input for business email and password field.
+3. Log in using the correct credentials (user input).
+4. Verify that you have landed on the correct page after login by checking for the text “Welcome” on the page — if available, mark as Pass, otherwise Fail.
+5. Check if the Add Product option is available — if yes, Pass, otherwise Fail.
+6. Verify if the Add Product button is clickable — if clickable, Pass, otherwise Fail.
+7. Click on the Add Product button. An Add Classification pop-up should appear — if yes, Pass, otherwise Fail.
+8. Check if options are available in the dropdown on the Add Classification pop-up.
+9. Select any one category from the options available.
+10. Click the Done button.
+11. Verify that you are redirected to the Add Product page with a header saying “Add Product” — if yes, Pass, otherwise Fail.
+12. Check if the Classification field is non-editable — if yes, Pass, otherwise Fail.
+13. Verify if Product Title is a mandatory field — if yes, Pass, otherwise Fail validate it by red asterisk sign.
+14. Enter a valid product name in the Title field.
+15. Verify if Price is a mandatory field — if yes, Pass, otherwise Fail.
+16. Enter an amount in the Amount field.
+17. Verify if SKU is a mandatory field — if yes, Pass, otherwise Fail.
+18. Enter a random SKU in the SKU field.
+19. Check if the Variants Attribute button is available — if yes, Pass, otherwise Fail.
+20. Verify that clicking the Variants Attribute button expands a dropdown/selector — if yes, Pass, otherwise Fail.
+21. Check if you are able to select or multi-select the values.
+22. Verify that an Add (+) button appears in front of the attribute(s) you selected — if yes, Pass, otherwise Fail.
+23. Check if clicking the Add (+) button triggers a pop-up that allows you to select or multi-select values — if yes, Pass, otherwise Fail.
+24. Select any value(s) from the checkboxes.
+25. Verify that after selecting the values and clicking Save, those values are listed below, allowing you to edit/fill UPC/EAN, SKU, Price, and Inventory, where Price and SKU are mandatory — if yes, Pass, otherwise Fail.
+26. Check if there is a Status option with a dropdown having Active auto-selected — if yes, Pass, otherwise Fail.
+27. Click Save at the top of the page and check for the Product Saved message on the screen (wait at least one minute). If displayed, Pass, otherwise Fail.
+28. Click the Back button next to the created product’s name.
+29. Verify that you are redirected to the Product Listing page — if yes, Pass, otherwise Fail.
+30. Check if the product you just created is listed on the page with the correct information entered previously — if yes, Pass, otherwise Fail.
+31. Verify that there is a Variants hyperlink under the product name you just created — if yes, Pass, otherwise Fail.
+32. Check if clicking on the Variants hyperlink opens a pop-up displaying all the variants you created, including Name, SKU, and Status — if yes, Pass, otherwise Fail.
+33. Verify that the Name, SKU, and Status are displayed correctly and match the information entered while adding the product — if yes, Pass, otherwise Fail.
+34. If all steps are completed successfully, mark the scenario as “Pass.”
+
+

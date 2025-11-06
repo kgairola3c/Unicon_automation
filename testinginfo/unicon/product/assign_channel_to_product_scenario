@@ -1,0 +1,19 @@
+# scenario: assign_channel_to_product_new
+
+Precondition: User is logged into UniCon and is on the Product Listing page at:
+
+1. Navigate to https://unicon-stag.cifapps.com/panel/68dbc5f478e4314f2e0c20f2/product_listing
+2. If page has "Welcome" we are at dashboard, if we are at dashboard check for the "Product List" option at the right side bar, if found navigate to that page
+3. Confirm we are at right page with the heading in the page "Products"
+4. Find the product table having columns "Image", "Title", "SKU" etc.
+4. Verify that the "Channels" column is present in the product listing table,If not found, return fail.
+5. Check the value under the "Channels" column for the target product having "N/A", choose it, if not found pass the test and complete the script. Remember this product or keep this product's unique identifier to use later.
+5.Verify that the "Actions" column is present in the same row as the product,If not found, fail the case.
+6. Click on the three dots (ellipsis menu) under the "Actions" column,if successfully clicked, proceed, if not clickable or not found, fail the case.
+7. Verify that the "Assign to" option is visible in the dropdown menu or the list open,if no options or list found, fail the case.
+8. Click on the "Assign to" option/item.
+9. Verify that a modal/popup window appears for account assignment with text "Assign Channel Accounts". If modal does not appear, fail the case.
+10. Inside the modal, locate the available accounts for connected channels with the checkboxes.
+11. Find the "TikTok US" account and select the first checkbox under it.
+12. Click the "Save" button in the modal.
+13. Again go to the same product being slected earlier using the unique identifier, verify that the "Channels" column for the product now displays "TikTok US". If it does, pass the test, else fail.

@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+---
+- Any prompt that is provided in the context you have to follow it strictly.
+- If prompt says you have to follow **Parallel MCP + Test Development**  with each step it should always be considered always thus write test code immediately after the MCP execution is success at a step

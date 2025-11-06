@@ -1,0 +1,33 @@
+# Scenario: Variant product upload
+1. Navigate to the URL: UniCon Live
+2. Login with correct credentials/Google SSO
+3. To verify that you have landed on the correct page after login, check for Add Product, Add channel, Overview, Activities, Channel Setup and Announcement options to be present on the dashboard. And the Home option in the side menu will be highlighted.
+4. There are two ways to add product in Unicon:-
+a) Add product button on Home page
+b) Add product button on Product Lists>Product page
+5. Procedure of adding the product is unicorn is same for both the cases
+6. Click on Add product button
+7. An Add Classification pop up appears. If yes then Pass else fail.
+8. Select among the Classifications listed in the dropdown available on the Add Classification pop up.
+9. Select first category from the drop down.
+10. Click on the Done button.
+11. Check if you get redirected to the add product page with a header saying “Add Product”. If yes then Pass else fail.
+12. Check if Classification is non-editable. If yes then Pass else fail.
+13. Check if Product Title is a mandatory field. If yes then Pass else fail.
+14. Check if Price is a Mandatory field. If yes then Pass else fail.
+15. Check if SKU is a Mandatory field. If yes then Pass else fail.
+16. Check if the Variants Attribute button is available or not. If yes then Pass else fail.
+17. Check if clicking on Variants Attribute button, It expands to a dropdown/selector. If yes then Pass else fail. If yes then Pass else fail.
+18. Check if an add+ button appears in front of the attribute/attributes you selected, If yes then Pass else fail.
+19. Check if you are able to click on add+ button which triggers a pop up on which you are allowed to select/multi select the values. If yes then Pass else fail.
+20. Check if on selecting the values and clicking on save,those values are enlisted below allowing you to edit/fill UPC/EAN, SKU, PRICE AND INVENTORY, among which Price and SKU are mandatory to edit/fill If yes then Pass else fail.
+21. Check if there is a Status option with a dropdown having Active as auto selected. If yes then pass else fail.
+22. Now click on save at the top of the page and check for the Product saved message on the screen. Wait for at least a minute, If yes then pass else fail.
+23. Now click on the back button provided next to the created product's name.
+24. This will redirect you to the Product listing page, If yes then pass else fail.
+25. Check if the product you created just now is listed on that page, With correct information entered previously by you, If yes then pass else fail.
+26. Check if there is a hyperlink named variants under the product name you just created,If yes then pass else fail.
+27. Check if clicking on that hyperlink triggers a pop up displaying all the variants which you created with name, SKU and status, If yes then pass else fail.
+28. Check if the name, SKU and Status are displayed correctly and similar to what you just entered/selected while adding a product. If yes then pass else fail.
+29. If all steps are completed correctly, mark the scenario as "Pass."
+

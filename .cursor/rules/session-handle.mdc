@@ -1,0 +1,13 @@
+---
+alwaysApply: true
+---
+Rule: Session Handling for All Projects
+  - Use `auth.spec.js` as the **only file** allowed to generate and save session data using:
+  await context.storageState({ path: 'auth/amazon/session.json' });
+  - For **all other tests**, DO NOT save or overwrite session data.
+  ✅ Only **load** the session using:
+    const context = await browser.newContext({ storageState: 'auth/amazon/session.json' });
+  - Never use `context.storageState()` outside of `auth.spec.js`.
+  - Ensure session is valid and already exists before starting any test.
+  - If session is missing, instruct the user to run `auth.spec.js` first.
+  - When running the browser through MCP, don't close the browser window until user do it itself

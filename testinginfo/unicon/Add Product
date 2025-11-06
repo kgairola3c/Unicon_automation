@@ -1,0 +1,24 @@
+# scenario: Test Case 2: Add Product with Classification
+
+Precondition: User is logged into UniCon and is on the dashboard.
+1. Click the Add Product button on the dashboard.
+2. Verify that the Add Product form/modal opens.
+3. Click on Add Classification inside the form.
+4. Verify that the Add classification popup appears.
+5. Click on the classification dropdown field in the popup.
+6. Verify that the dropdown displays available options such as Test classification, accessories, APPAREL.
+7. Select accessories from the dropdown.
+8. Click the Done button in the popup.
+9. Verify that the selected classification is displayed in the Add Product form.
+10. Enter a product title in the Product Title field.
+11. Enter a product description in the Product Description field.
+12. Verify that both fields display the entered details.
+13. Upload one or more product images using the Media option.
+14. Verify that the uploaded media preview is visible in the product form.
+15. Click the Save button to save the product.
+16. Verify that a success confirmation is shown.
+17. Navigate to the Product List section.
+18. Search for the newly added product by its title.
+19. Verify that the product appears in the list with the selected classification and correct status.
+20. Go back to the dashboard.
+21. Verify that the Total Products count has increased by one compared to before the product creation.

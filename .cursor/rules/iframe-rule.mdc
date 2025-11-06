@@ -1,0 +1,7 @@
+---
+alwaysApply: true
+---
+Rule: Safe Iframe Access
+- Always extract information from iframe elements using safe DOM attributes only.
+- Never try to access iframe.contentWindow.document or iframe.contentDocument directly
+- unless the iframe is same-origin and has been explicitly marked as trusted.

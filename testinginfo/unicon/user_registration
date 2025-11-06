@@ -1,0 +1,14 @@
+# scenario: user_registration
+1.Go to https://uni-stag-backend.cifapps.com/sso/user/register; if the URL opens successfully, mark it as pass, otherwise fail.
+2.Upon page load, verify the correct page by checking for the heading or text "Get started in minutes"; if present, mark as pass, otherwise fail.
+3.Look for the ”Continue with google” option; if found, mark it as pass, otherwise fail.
+4.Check if the fields “Business email”, ”password”, and “confirm password” are available; if so, mark it as pass, otherwise fail.
+5.Prompt the user to input values for “Business email”, ”password”, and “confirm password”. Once filled, click the checkbox for “Accept our terms and conditions”; if successfully clicked, mark as pass, otherwise fail.\
+6.Each time you enter an email ID, append a unique value to it.
+7.After checking the option, click the “Continue with email” button. If redirected to another page, mark it as pass, otherwise fail.
+8.If the page is redirected to another page, mark it as pass, otherwise fail.\
+9.Check the redirected page for the presence of the text 'Verify your email to complete setup'. If the text is found, mark it as pass; otherwise, mark it as fail.
+9.To test this scenario auth file execution is not required
+
+
+

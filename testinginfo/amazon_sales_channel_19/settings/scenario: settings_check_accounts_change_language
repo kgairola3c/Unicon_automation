@@ -1,0 +1,13 @@
+1. Navigate to https://admin.shopify.com/store/newstore-19june25/apps/amazon-sales-channel-1/panel/user/config/accounts
+2. On page load confirm the correct page by checking for a heading or text "Settings"
+3. You will find many tabs in this section, tabs like "Accounts", "Notifications", "Product Settings" etc.
+4. Verify if currently we are at "Accounts" tab
+5. Here find the section having text something like "Language Preference", if found pass the case else fail
+6. Here you will find a selector/dropdown to change the language, find it, if found pass the case else fail
+7. Open the selection/dropdown field and check what options are available, if options available they can be in selectors/popover, pass the case else fail
+8. From the options/list search if we have "Deutsch" available, if found pass the case else fail
+9. It will popup a modal/popover/popup, with two buttons "Cancel" and "Confirm", mark it pass if found else fail
+10. Click "Confirm" button, and wait for page to reload with changed language
+11. Confirm the language is changed by checking the heading/text of the page in "Deutsch" language which is "Einstellungen", if found pass the case else fail
+12. Again go to the dropdown or selection field, and select language "English(Default)" and follow steps 9 and 10 for selection, mark it success if the language of teh section again changes to "English"
+13. If all the steps completed mark the scenario as pass

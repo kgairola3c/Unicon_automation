@@ -1,0 +1,193 @@
+# PSEUDOCODE: Parallel MCP + Test Development with Playwright MCP tool
+# One scenario at a time. Every step MCP-verified before code is written.
+
+INPUTS:
+  appname            := <string>
+  module_name        := <string>
+  scenario_name      := <string>
+  scenario_file_path := "testinginfo/{appname}/modules/{module_name}/{scenario_name}_scenarios.txt"
+  session_file_path  := "auth/{appname}/session.json"
+  auth_spec_path     := "tests/{appname}/auth.spec.js"
+  test_out_path      := "tests/{appname}/{module_name}/{scenario_name}.spec.js"
+  summary_template   := "templates/summarytemplate.md"
+  summary_out_path   := "testsummary/{appname}/{module_name}/{scenario_name}_summary.md"
+
+TOOLS:
+  MCP.playwright        # executes actions, inspects DOM, returns working selectors/values/urls
+  MCP.test_verifier     # playwright-test-verifier for final validation
+  FS                    # read/write files
+  SHELL                 # run Playwright tests
+
+GUARDRAILS (always enforce):
+  - Do not write test code for a step until MCP proves the step works
+  - Use exact selectors/values returned by MCP; do not guess
+  - After each coded step, add console.log confirmation
+  - Handle dynamic selectors by asking MCP for the current reliable selector
+  - Move to next step only after: MCP step PASSED AND coded step PASSED
+
+############################################################
+# 1) START: Load scenario + create initial test scaffold
+############################################################
+procedure START():
+  contents := FS.read_file(scenario_file_path)
+  test_title := PARSE_TEST_TITLE(contents)  # read line "# Scenario: {scenario_name}"
+  ASSERT test_title == scenario_name
+
+  # Create base test file with session handling scaffold
+  test_code := TEMPLATE_BASE_TEST_FILE(
+    appname=appname,
+    module_name=module_name,
+    scenario_name=scenario_name,
+    session_file_path=session_file_path,
+    auth_spec_path=auth_spec_path
+  )
+  FS.write_file(test_out_path, test_code)
+
+  scenario_steps := PARSE_STEPS(contents)  # ordered, atomic, executable steps
+  RETURN scenario_steps
+
+function TEMPLATE_BASE_TEST_FILE(...):
+  # Returns a minimal Playwright test with:
+  # - test.describe / test() with title = "# Scenario: {scenario_name}"
+  # - session handling:
+  #   * check session_file_path exists & valid
+  #   * if invalid/missing: run auth_spec_path (SHELL) then re-check
+  # - baseline beforeEach to load storageState from session_file_path
+  # - a placeholder test body where steps will be appended incrementally
+  # - utilities: assertWithLog, waitForStable, retry(fn), ensureUrl(url)
+  return string
+
+############################################################
+# 2) PARALLEL: MCP step → code step (strict interleaving)
+############################################################
+procedure BUILD_TEST(scenario_steps):
+  for step_index, step in enumerate(scenario_steps):
+    # 2.1 Run step via MCP, verify it works, get exact selectors/urls/values
+    mcp_result := MCP.playwright.run(step)
+      # Should return:
+      #   status: "success" | "fail"
+      #   url?          : string (if navigation relevant)
+      #   selector_map? : {logical_name: concrete_selector}
+      #   values?       : {field_name: value}
+      #   notes?        : string (diagnostics)
+      #   waitHints?    : {type: 'networkidle'|'visible'|'attached'|'detached'|'timeout', value: number|selector}
+    IF mcp_result.status != "success":
+      mcp_result := MCP_DEBUG_AND_FIX(step)       # loop until success
+      ASSERT mcp_result.status == "success"
+
+    # 2.2 Append the exact working action to the test code
+    action_snippet := CODEGEN_FROM_MCP(step, mcp_result)  # use exact selectors/values
+    test_code := FS.read_file(test_out_path)
+    test_code := INSERT_STEP_SNIPPET(test_code, action_snippet, step_index)
+    FS.write_file(test_out_path, test_code)
+
+    # 2.3 Immediately run the partial test to ensure parity with MCP
+    run_result := SHELL.exec("npx playwright test " + test_out_path + " --grep '" + scenario_name + "'")
+    IF run_result.failed:
+      # 2.4 Debug with MCP again for THIS step only; update code until pass
+      fix := MCP_DEBUG_FROM_FAILURE(run_result.logs, step, mcp_result)
+      IF fix.updated_selectors_or_actions:
+        action_snippet := CODEGEN_FROM_MCP(step, fix.mcp_result)
+        test_code := FS.read_file(test_out_path)
+        test_code := REPLACE_STEP_SNIPPET(test_code, action_snippet, step_index)
+        FS.write_file(test_out_path, test_code)
+      # Re-run just this scenario
+      run_result := SHELL.exec("npx playwright test " + test_out_path + " --grep '" + scenario_name + "'")
+      ASSERT run_result.passed
+
+    # 2.5 Proceed only when both MCP and code have passed for this step
+    CONTINUE
+
+function MCP_DEBUG_AND_FIX(step):
+  loop:
+    diag := MCP.playwright.diagnose(step)
+    fix  := MCP.playwright.apply(diag)    # try new selector/value/wait strategy
+    res  := MCP.playwright.run(step)
+    if res.status == "success": return res
+    # else continue loop
+
+function CODEGEN_FROM_MCP(step, mcp_result):
+  # Produce Playwright code using exact:
+  # - url (if navigation)
+  # - selector_map[*] (no guessing; keep attributes like [aria-owns=":r2a:"])
+  # - values[*]
+  # - waits per waitHints (e.g., await page.waitForLoadState('networkidle'); or locator.waitFor())
+  # Add: console.log("STEP {i}: <short description> ✓")
+  # Add: defensive checks (expect(locator).toBeVisible(), URL assertions, etc.)
+  return string
+
+############################################################
+# 3) FINALIZE: Session handling + save final test
+############################################################
+procedure FINALIZE_TEST():
+  # Ensure session handling logic:
+  # - Validate session_file_path; if invalid, run auth_spec_path then retry
+  # Confirm test file saved at test_out_path (already used throughout)
+  ENSURE_SESSION_HANDLING_IN_FILE(test_out_path, session_file_path, auth_spec_path)
+  SAVE_FILE(test_out_path)  # no-op if unchanged
+
+############################################################
+# 4) RUN & DEBUG FULL SCENARIO
+############################################################
+procedure RUN_AND_DEBUG():
+  run_full := SHELL.exec("npx playwright test " + test_out_path + " --grep '" + scenario_name + "'")
+  if run_full.failed:
+    failing_step := IDENTIFY_FAILING_STEP_FROM_OUTPUT(run_full.logs)
+    # Use MCP on that failing step only
+    repaired := MCP_DEBUG_AND_FIX(failing_step)
+    # Update code with repaired exact selectors/values/waits
+    updated_snippet := CODEGEN_FROM_MCP(failing_step, repaired)
+    test_code := FS.read_file(test_out_path)
+    test_code := REPLACE_STEP_SNIPPET(test_code, updated_snippet, failing_step.index)
+    FS.write_file(test_out_path, test_code)
+    # Re-run full test until pass
+    goto RUN_AND_DEBUG
+  else:
+    return "passed"
+
+############################################################
+# 5) VERIFY WITH MCP TEST VERIFIER + SUMMARY
+############################################################
+procedure VERIFY_AND_SUMMARIZE():
+  verdict := MCP.test_verifier.verify(test_out_path)
+  if verdict.status == "fail":
+    failing_points := verdict.details
+    # For each failing point, fix via MCP + code update as above
+    for fp in failing_points:
+      repaired := MCP_DEBUG_AND_FIX(fp.step)
+      updated_snippet := CODEGEN_FROM_MCP(fp.step, repaired)
+      test_code := FS.read_file(test_out_path)
+      test_code := REPLACE_STEP_SNIPPET(test_code, updated_snippet, fp.step.index)
+      FS.write_file(test_out_path, test_code)
+    # Re-verify after fixes
+    goto VERIFY_AND_SUMMARIZE
+  else:
+    # Generate human-readable summary from template
+    template := FS.read_file(summary_template)
+    summary  := RENDER_SUMMARY(template, {
+      appname, module_name, scenario_name,
+      pass_rate:=100,
+      coverage := CALCULATE_COVERAGE_FROM_STEPS_AND_ASSERTS(test_out_path),
+      flakiness:= ANALYZE_FLAKINESS(run_history),
+      steps    := scenario_steps,
+      evidence := {screenshots?, logs?, videos?},
+      environment := {browser, headless, baseURL, auth_state: session_file_path},
+      stability_notes := derived_from_waitHints_and_retries,
+      improvements := future_suggestions
+    })
+    FS.ensure_dir(dirname(summary_out_path))
+    FS.write_file(summary_out_path, summary)
+    return "complete"
+
+############################################################
+# ENTRYPOINT (one scenario)
+############################################################
+procedure MAIN(appname, module_name, scenario_name):
+  steps := START()
+  BUILD_TEST(steps)
+  FINALIZE_TEST()
+  RUN_AND_DEBUG()
+  VERIFY_AND_SUMMARIZE()
+  return "SUCCESS"
+
+# END PSEUDOCODE

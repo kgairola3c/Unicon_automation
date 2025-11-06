@@ -1,0 +1,199 @@
+{
+  "cookies": [
+    {
+      "name": "zalb_223a8cb0fe",
+      "value": "eb5c4e74e6ec29e3c42f06c805b6b632",
+      "domain": "salesiq.zohopublic.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "LS_CSRF_TOKEN",
+      "value": "6be00f84-0562-472f-8417-ddc53357da59",
+      "domain": "salesiq.zohopublic.in",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uesign",
+      "value": "91a404990eabdf739ccfee52f54ec3c9a0c998f397f8b0f6e853df617758708071949e8999d3a7273fd93a0684508d36",
+      "domain": "salesiq.zohopublic.in",
+      "path": "/",
+      "expires": 1765003048,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CLID",
+      "value": "2ae1f3f5a85a4d38808166bf2d9119b7.20251106.20261106",
+      "domain": "www.clarity.ms",
+      "path": "/",
+      "expires": 1793947048,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SM",
+      "value": "C",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "2338813FECF662AE022397A3ED9463F1",
+      "domain": ".clarity.ms",
+      "path": "/",
+      "expires": 1796107049,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1763015849,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ANONCHK",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1762411649,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "PHPSESSID",
+      "value": "99179706a83d11696542cc369a006038",
+      "domain": "uni-stag-backend.cifapps.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clck",
+      "value": "1n5xzn8%5E2%5Eg0s%5E0%5E2136",
+      "domain": ".cifapps.com",
+      "path": "/",
+      "expires": 1793947048,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hjSessionUser_6446683",
+      "value": "eyJpZCI6IjA5ZTEyNDhlLTA1NTMtNTkwYS1hMGIyLWFmN2RhNTdhZTY5MCIsImNyZWF0ZWQiOjE3NjI0MTEwNDkwNjAsImV4aXN0aW5nIjp0cnVlfQ==",
+      "domain": ".cifapps.com",
+      "path": "/",
+      "expires": 1793947049,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_hjSession_6446683",
+      "value": "eyJpZCI6IjM1YWU2YzZkLWM0ZWItNGIzNy1iNTZhLTFkOTdlZjQ5NTc3MSIsImMiOjE3NjI0MTEwNDkwNjEsInMiOjEsInIiOjEsInNiIjowLCJzciI6MCwic2UiOjAsImZzIjoxLCJzcCI6MH0=",
+      "domain": ".cifapps.com",
+      "path": "/",
+      "expires": 1762412849,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "cedcommercesupportapps-_zldp",
+      "value": "K%2B9%2BgpxQQJ4oUNRuDuncA9M%2B1kmvA1YRr2%2FnUM3ZCOfAMB1WllNuhT%2BWdI2Pn8peLfwiiIiQ7qg%3D",
+      "domain": "unicon-stag.cifapps.com",
+      "path": "/",
+      "expires": 1796971049,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "cedcommercesupportapps-_zldt",
+      "value": "c13f48c7-89bc-47fc-8d8b-8e1a9ada3c2f-2",
+      "domain": "unicon-stag.cifapps.com",
+      "path": "/",
+      "expires": 1796971049,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clsk",
+      "value": "1xls7b2%5E1762411052559%5E2%5E1%5Ey.clarity.ms%2Fcollect",
+      "domain": ".cifapps.com",
+      "path": "/",
+      "expires": 1762497452,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "2338813FECF662AE022397A3ED9463F1",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1796107049,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1763015849,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SRM_B",
+      "value": "2338813FECF662AE022397A3ED9463F1",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1796107049,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://unicon-stag.cifapps.com",
+      "localStorage": [
+        {
+          "name": "hjActiveViewportIds",
+          "value": "[{\"id\":\"c20f7352-1f8f-49ff-96e3-5d111cfc267f\",\"expireTimestamp\":1762432650480}]"
+        },
+        {
+          "name": "siq_embed",
+          "value": "{\"ZSIQ_siqcce3c0b65fbf15554c0a6d68259821691ac694a2364fc38bda4ef805148143f3f46b4f05af2eef8bf73e7fec661c455b\":{\"avuid\":\"2eb42047-bc03-4c22-8606-608230950afb\",\"embedDetails\":{\"avuid\":\"2eb42047-bc03-4c22-8606-608230950afb\",\"brandName\":\"CedCommerce Support\",\"widgetId\":\"siq6a812b97d0fe82104230a55c74415a144e3de20335a10e1cc1892eb69520e27d\",\"chatConfig\":{\"code\":\"siqcce3c0b65fbf15554c0a6d68259821691ac694a2364fc38bda4ef805148143f3f46b4f05af2eef8bf73e7fec661c455b\",\"siq_share_screen\":true,\"reaction\":{\"enabled\":true,\"neutral\":\"\",\"sad\":\"\",\"happy\":\"\"},\"print\":true,\"feedback\":{\"enabled\":true,\"message\":\"\"},\"show_company_logo\":true,\"custom_css\":{\"url\":\"\",\"enabled\":false,\"new_float_url\":\"\",\"new_float_file_name\":\"\",\"file_name\":\"\"},\"show_operator_image\":true,\"waiting_message\":\"\",\"modified_time\":\"1743612642965\",\"greeting\":{\"enabled\":true,\"message\":\"\"},\"agents_offline\":{\"response\":\"\",\"message\":\"\"},\"thanking_message\":\"\",\"questioner\":\"\",\"mute_sound\":true,\"rating\":{\"msg_5\":\"\",\"msg_4\":\"\",\"msg_3\":\"\",\"msg_2\":\"\",\"enabled\":true,\"msg_1\":\"\"},\"question\":\"\",\"agents_busy\":{\"response\":\"\",\"message\":\"\"},\"use_default_color\":true,\"app_name\":\"CedCommerce Support\",\"size\":\"medium\",\"color\":\"#483c8b\",\"show_conversation_question\":true,\"agents_engaged\":{\"response\":\"\",\"message\":\"\"},\"messages\":{\"chat_transfer\":[{\"enabled\":false,\"channel\":\"sdk\",\"text\":\"\"},{\"enabled\":false,\"channel\":\"website\",\"text\":\"\"}],\"agents_busy\":[{\"enabled\":false,\"channel\":\"sdk\",\"text\":\"\"},{\"enabled\":false,\"channel\":\"website\",\"text\":\"\"}]},\"labels\":{\"feedback\":\"\",\"feedback_and_rating\":\"\",\"rating\":\"\"},\"theme\":\"pattern\"},\"callDetail\":{\"feedback\":{\"enabled\":true,\"message\":\"\"},\"messages\":{\"agents_engaged\":\"\",\"waiting\":\"\",\"offline_response\":\"\",\"agents_busy\":\"\"},\"reaction\":{\"enabled\":true,\"neutral\":\"\",\"sad\":\"\",\"happy\":\"\"},\"waitingTime\":60},\"isRTLLang\":false,\"components\":[\"chat\",\"proactive\"],\"enabled\":true,\"font\":\"Lato\",\"formType\":\"conversation\",\"lang\":\"default\",\"companyName\":\"CedCommerce\",\"embedStatus\":\"online\",\"resources\":{\"faq\":{\"merge_department\":true,\"categorial_view\":true,\"sort_type\":\"most_viewed\",\"custom_title\":{\"th\":\"คำถามที่ถามบ่อย\",\"ka\":\"FAQs\",\"nb\":\"Vanlige spørsmål\",\"te\":\"FAQs\",\"zh\":\"常见问题\",\"ta\":\"FAQகள்\",\"ar\":\"أسئلة متكررة\",\"gu\":\"FAQs\",\"zh_tw\":\"常見問題\",\"ms\":\"Soalan Lazim\",\"fa_IR\":\"FAQs\",\"mr\":\"FAQs\",\"pt\":\"Perguntas frequentes\",\"sv\":\"Vanliga frågor och svar\",\"ml\":\"FAQs\",\"de\":\"Häufig gestellte Fragen (FAQ)\",\"pl\":\"Często zadawane pytania\",\"sl\":\"Pogosta vprašanja\",\"da\":\"Ofte stillede spørgsmål\",\"sk\":\"Najčastejšie otázky\",\"si\":\"නිති අසන පැන\",\"ga\":\"FAQs\",\"vi\":\"Những Câu Hỏi Thường Gặp\",\"ja\":\"よくある質問\",\"pa\":\"FAQs\",\"cs\":\"Nejčastější dotazy\",\"iw\":\"שאלות נפוצות\",\"fr\":\"FAQ\",\"it\":\"Domande frequenti\",\"uz\":\"FAQs\",\"ru\":\"Вопросы и ответы\",\"or\":\"FAQs\",\"fi\":\"Usein kysytyt kysymykset\",\"ro\":\"FAQs\",\"ca\":\"FAQs\",\"id\":\"Tanya jawab\",\"uk\":\"Запитання й відповіді\",\"pt_br\":\"Perguntas frequentes\",\"fil\":\"Mga FAQ\",\"hy\":\"FAQs\",\"es\":\"Preguntas frecuentes\",\"hu\":\"GY.I.K.\",\"bn\":\"FAQs\",\"hr\":\"Najčešća pitanja\",\"en\":\"FAQs\",\"el\":\"Συχνές ερωτήσεις (FAQ)\",\"ko\":\"FAQ\",\"kn\":\"FAQs\",\"bg\":\"ЧЗВ\",\"tr\":\"SSS\",\"kk\":\"FAQs\",\"hi\":\"FAQs\",\"nl\":\"Meest gestelde vragen\",\"he\":\"שאלות נפוצות\"},\"enabled\":false,\"allow_likes\":true,\"show_creator_image\":true,\"default_language\":{\"enabled\":true,\"code\":\"en\"}},\"app_name\":\"CedCommerce Support\",\"code\":\"siqcce3c0b65fbf15554c0a6d68259821691ac694a2364fc38bda4ef805148143f3f46b4f05af2eef8bf73e7fec661c455b\",\"article\":{\"merge_department\":true,\"categorial_view\":true,\"sort_type\":\"most_viewed\",\"custom_title\":{\"th\":\"บทความ I\",\"ka\":\"სტატიები\",\"nb\":\"Artikler\",\"te\":\"ఆర్టికల్స్\",\"zh\":\"文章\",\"ta\":\"கட்டுரைகள்\",\"ar\":\"مقالات\",\"gu\":\"લેખ\",\"zh_tw\":\"文章\",\"ms\":\"Artikel-artikel\",\"fa_IR\":\"مقالات\",\"mr\":\"वस्तू\",\"pt\":\"Artigos\",\"sv\":\"Artiklar\",\"ml\":\"ലേഖനങ്ങൾ\",\"de\":\"Artikel\",\"pl\":\"Artykuły\",\"sl\":\"Članki\",\"da\":\"Artikler\",\"sk\":\"Články\",\"si\":\"ලිපි\",\"ga\":\"Ailt\",\"vi\":\"Bài viết\",\"ja\":\"記事\",\"pa\":\"ਲੇਖ\",\"cs\":\"Články\",\"iw\":\"סעיפים\",\"fr\":\"Articles\",\"it\":\"Articoli\",\"uz\":\"Maqolalar\",\"ru\":\"Статьи\",\"or\":\"ପ୍ରବନ୍ଧଗୁଡିକ\",\"fi\":\"Artikkelit\",\"ro\":\"Articole\",\"ca\":\"Articles\",\"id\":\"Artikel\",\"uk\":\"Статті\",\"pt_br\":\"Artigos\",\"fil\":\"Mga Artikulo\",\"hy\":\"Հոդվածներ\",\"es\":\"Artículos\",\"hu\":\"Cikkek\",\"bn\":\"আর্টিকেলসমূহ\",\"hr\":\"Članci\",\"en\":\"Articles\",\"el\":\"Άρθρα\",\"ko\":\"글\",\"kn\":\"ಲೇಖನಗಳು\",\"bg\":\"Статии\",\"tr\":\"Makaleler\",\"kk\":\"Мақалалар\",\"hi\":\"आलेख\",\"nl\":\"Artikelen\",\"he\":\"סעיפים\"},\"enabled\":false,\"allow_likes\":true,\"show_creator_image\":true,\"default_language\":{\"enabled\":true,\"code\":\"en\"}}},\"resourceObj\":{\"use_chat_departments\":true,\"departments\":[{\"107007000000077025\":\"Support Team\"}]},\"privacy\":true,\"drivenBySiqLink\":\"https://www.zoho.in/salesiq?source=freelogo\",\"brandLogoUrl\":\"\",\"showEmoji\":false,\"hideOnOffline\":false,\"productName\":\"Zoho SalesIQ\",\"hasCallRecording\":true,\"showVoiceNote\":true,\"viewConversations\":false,\"jwtConfig\":{\"enabled\":false,\"secret_key\":\"\"},\"hasReadReceipt\":false,\"isWhiteLabelled\":false,\"hasReopenChat\":true,\"allowParellelChat\":false,\"wTime\":120,\"sendEmail\":true,\"hasFileShare\":true,\"uniqueName\":\"cedcommercesupportapps\",\"isBHEnabled\":false,\"onlineContent\":{\"header\":\"\",\"desc\":\"\"},\"offlineContent\":{\"header\":\"\",\"desc\":\"\"},\"messageActionConfig\":{\"operator\":{\"edit\":true,\"delete\":true},\"enabled\":true,\"visitor\":{\"edit\":false,\"delete\":false}},\"gtPolicyUrl\":\"https://cloud.google.com/translate/attribution\",\"gtPolicyConfig\":{\"url\":\"\",\"code\":1},\"cookieConfig\":{\"code\":0,\"url\":\"\",\"content\":\"\"},\"cookiePreference\":\"default\",\"chatTerms\":{\"enabled\":0,\"url\":\"\"},\"ccMasking\":{\"enabled\":true,\"consentContent\":\"\"},\"integrations\":{\"analytics\":[1],\"mailchimp\":{\"enabled\":false},\"campaign\":{},\"enabled_integrations\":\"[21, 13, 3, 6, 2, 14, 31, 8, 40]\"},\"hasScreenShare\":true,\"utsDomain\":\"vts.zohopublic.in\",\"widget\":{\"float\":{\"color\":\"#0066cc\",\"customSticker\":{\"offline\":{\"uploaded\":false,\"is_preview\":false,\"url\":\"\",\"file_name\":\"\",\"id\":\"\"},\"online\":{\"uploaded\":false,\"is_preview\":false,\"url\":\"\",\"file_name\":\"\",\"id\":\"\"},\"enabled\":false},\"showCompanyLogo\":false,\"hideTooltip\":true,\"hideInMobile\":false,\"position\":\"bottom_right\",\"gravatar\":{\"is_preview\":false,\"url\":\"\",\"enabled\":false,\"fpath\":\"\",\"file_name\":\"\",\"id\":\"\"}}},\"version\":\"V26\",\"lsid\":\"107007000002457513\",\"lastModified\":\"1761735999802\",\"i18nKeys\":{\"chat_window\":{\"cookie.your.preference\":\"Your Cookie Preference\",\"cookie.analytics\":\"Analytics\",\"cookie.analytics.desc\":\"These cookies are used to help us understand how our website is being used. They can also be used to analyze the effectiveness of our marketing activities and to create a personalized browsing experience for you.\",\"cookie.performance.desc\":\"These cookies are used to enhance your browsing experience. Also, these cookies will aid us in assisting you better with our engagement and support tools. \",\"cookie.preference\":\"Preferences\",\"cookie.learnmore\":\"Learn more\",\"cookie.essential\":\"Essential\",\"cookie.performance\":\"Performance\",\"cookie.discard.changes\":\"Discard Changes\",\"cookie.essential.desc\":\"These cookies are necessary for the basic functionality of the website. Without these cookies, certain functions, like live chat, knowledge base, etc., will not work. \",\"cookie.accept.all\":\"Accept All\",\"cookie.save.accept\":\"Save & Accept\",\"cookie.your.preference.desc\":\"We use different types of cookies to optimize your experience on our website. Click on the categories that you want to allow. Visit our website to learn more about our \",\"cookie.use.essential\":\"Use Essential Only\",\"cookie.policy\":\"Cookie Policy\"},\"chat_widget\":{\"button.offline.maintitle\":\"We're offline!\",\"av.info.callnow\":\"Call Now\",\"gdpr.banner.accept\":\"Accept\",\"button.online.maintitle\":\"We're online!\",\"personalize.online.maintitle\":\"Let's chat!\",\"gdpr.banner.decline\":\"Decline\",\"gdpr.banner.notifypreferences\":\"We use cookies to improve user experience and analyze website traffic. By clicking \\\"Accept\\\", you agree to our website's cookie use as described in our Cookie Policy. You can change your cookie settings at any time by clicking \\\"Preferences\\\".\",\"operatorimage.alt.text\":\"Operator\",\"gdpr.banner.donottrack\":\"This website make use of cookies to give you the best possible experience when you visit our website. By continuing your browsing, you implicitly consent to our use of cookies on this website. If you do not want cookies on your device, please click \\\"Do not track\\\".\",\"button.online.byline\":\"Let's chat!\",\"gdpr.banner.cookie.acceptall\":\"Accept All\",\"customsticker.alt.text\":\"Chat Widget\",\"gravatar.alt.text\":\"Gravatar\",\"gdpr.banner.learnmore\":\"Learn More\",\"float.chat.text\":\"Chat now\",\"gdpr.banner.button.donottrack\":\"Do not track\",\"float.online.maintitle\":\"We're Online!\",\"companylogo.alt.text\":\"Company Logo\",\"personalize.offline.maintitle\":\"Leave a message\",\"button.offline.byline\":\"Leave a message\",\"float.offline.byline\":\"Leave a message\",\"gdpr.banner.preferences\":\"Preferences\",\"float.online.byline\":\"How may I help you today?\",\"gdpr.banner.notify\":\"We use cookies to give you the best possible experience while you browse through our website. By pursuing the use of our website you implicitly agree to the usage of cookies on this site.\",\"gdpr.banner.button.ok\":\"Got it!\",\"sticker.connect.text\":\"Connect\",\"float.offline.maintitle\":\"We're offline\"}},\"companyLogo\":{\"url\":\"https://in2-files.zohopublic.in/public/SalesIQ/download/d_60025617752_company1705495916654_60025617752?x-cli-msg=%7B%22x-siq-module%22%3A%22company%22%2C%22x-siq-soid%22%3A%2260025617752%22%2C%22x-siq-resourceid%22%3A%221705495916654_60025617752%22%2C%22x-siq-filetype%22%3A%22image%2Fjpg%22%2C%22x-siq-type%22%3A%22company_logo%22%7D\"},\"visitorInfo\":{\"country\":\"United States\"},\"dynamicConf\":{\"hasOnlyCall\":true,\"isBetaPortal\":false,\"useRTCPFlow\":false,\"hasWaitingBannerForBot\":false,\"isRatingOverrideDisabled\":true,\"isTriggerOnChatnowEnabled\":true,\"isWhiteLabellingEnabled\":true,\"isZohoV3Enabled\":false,\"isSliderDefaultValEnabled\":true,\"isTriggerWithoutTrackingEnabled\":true,\"isFirstNameFlowEnabled\":true,\"isCompanyInputEnhancement\":true,\"isRestrictVisitorInputEnabled\":true,\"isSliderHintEnabled\":true,\"isEmbedFeatureConfEnabled\":true,\"init_retracking\":false,\"isCrossWidgetNavigationEnabled\":true,\"media_device_settings\":false,\"offlineVoiceNoteInTranscriptEnabled\":true,\"isMailTranscriptNewFlow\":false,\"isSRIEnabled\":true,\"isWidgetDragEnabled\":false,\"isEmbedMobileView\":false,\"hasSelfService\":false,\"hasBroadcastDisabledFlow\":false,\"hasWmsLongpolling\":false,\"hasWmsSameSite\":false,\"allowBottomScroll\":false},\"licenseDetail\":{\"hasAudioCall\":true,\"hasFileShare\":true,\"hasFaq\":true,\"hasSiqScreenShare\":true,\"hasCreditMask\":true,\"hasAssistAccess\":true,\"planId\":30},\"portalConfig\":{\"portalName\":\"portal1653\",\"screenSharing\":true,\"audiocall\":true,\"soid\":\"60025617752\",\"gdprEnabled\":true,\"chatTranscript\":\"Automated\"},\"productUrl\":\"salesiq.zoho.in\",\"serverURL\":\"salesiq.zohopublic.in\",\"udConfig\":{\"event_based_url\":false,\"upload_server\":\"https://in2-files.zohopublic.in\",\"download_server\":\"https://in2-files.zohopublic.in\",\"enabled\":true,\"ud_revamp\":true,\"siq_ud_servicename\":\"SalesIQ\"},\"serviceName\":\"LiveDesk\",\"cdnConfig\":{\"js_static_server\":\"https://js.zohocdn.com\",\"media_file_hashes\":\"{\\\"sound/ping.wav\\\":\\\"MIvrVlfGosBQ64WMzmJ3eNiLwybJRdxplQHGxgnhe_mIDq8SJhmbQHg8pNEEUofr\\\",\\\"sound/buzz.wav\\\":\\\"BAugnnEwdIh-3ge4hbZQJditOMfF6pim-qnxJzyHJj9RY5iicYCu7p8XP-DjGvQ-\\\",\\\"flash/player.swf\\\":\\\"vdFCfM9h3idF4FNktHB_mKzfYxnXbEFuBAzjjB5jptYdQjeBjOsBCtlQ3pZaTXmq\\\",\\\"sound/ping.mp3\\\":\\\"B3Q7CttOJr4_tpj5BQsAbUyBDTjROkEVntM-uJp-rdZT3N_ALeIfWJZULOfCeBiL\\\",\\\"sound/hold.wav\\\":\\\"cQOug7Pn7TqYL_3-q4JkLA7FLiaoiELK7iT944BcICxRa609EKP6vk2JghBoNOrc\\\",\\\"sound/buzz.mp3\\\":\\\"06Ua8LHa5CibwD3H3boiNMZlu0SFMRFE_Hf1K45wa0fzmYCWUVXWbLcIik9ka8IK\\\",\\\"sound/ringtone.wav\\\":\\\"pF49JnvLUdX4Q24-TV8Yb7xzOHWCCuNtOcWBWHuniDoZs9viYymXtLt0zeImuQ6J\\\",\\\"sound/ringtone.mp3\\\":\\\"6HkUFZQAXQOkxIc_OxXMZ9IKe6pfek4g13-cM6XN19b43ZugRP2qjrc2xxwpDW39\\\",\\\"sound/shortnotification.wav\\\":\\\"FlitdKKGGvBk3aDSkFJUa8yXnNGdd92erIbDiASqNG8aVneUyH0ddgb0eWX55IwU\\\",\\\"sound/hold.mp3\\\":\\\"92inErqc0C-CFdE3G-2aS6y6j93CzpsBs-C5lXuv9Kyb6bydFUUDrYGTegk__2CC\\\",\\\"sound/waiting.wav\\\":\\\"G46UnmgS0vwmTkJ9j_6EyCE_020kBVCK3HU0f10cUzXX_ceQ9N1jGfSFqaL1kakB\\\",\\\"sound/shortnotification.mp3\\\":\\\"3uXuGauh-iYtXxDITexoKshIx05UhCGV8qQOxOM6O2tS8gahkzxj8YUW48QrTlyT\\\",\\\"sound/waiting.mp3\\\":\\\"vPTwgT6i9Pnt_SJcKcemPFjBsmgEV8sSjDHW1dlD2zFcU5NzAmFdZHnihsAFDmxc\\\"}\",\"css_static_server\":\"https://css.zohocdn.com\",\"enabled\":true,\"common_static_url\":\"https://static.zohocdn.com\"},\"use_apache\":true,\"editorUrl\":{\"ace_editor\":\"https://js.zohocdn.com/salesiq/thirdparty/js/aceeditor\"},\"media\":{\"server\":\"https://static.zohocdn.com/salesiq/MEDIA_14\"},\"wmsConfig\":{\"js_domain\":\"js.zohostatic.in\",\"domain\":\"wms.zohopublic.in\",\"js_url\":\"https://static.zohocdn.com/ichat/js/Oct_23_2025_11766173_wmsliteapi.js\",\"prdid\":\"LD\"},\"recordingDetails\":{\"audioConsent\":\"\",\"screenConsent\":\"\",\"type\":\"audio_call_and_screen_share\"},\"homePageConfigs\":{\"offline_content\":\"\",\"conversation_mode\":[\"chat\",\"call\"],\"online_content\":\"\",\"show_brand_logo\":false},\"mapConfig\":{\"css_url\":\"https://css.zohocdn.com/salesiq/thirdparty/styles/mapboxgl/mapbox-gl.css\",\"api_url\":\"https://js.zohocdn.com/salesiq/thirdparty/js/mapboxgl/mapbox-gl.js\",\"api_key\":\"73f269cc3db5c26abb9a6b58b33e7452\",\"static_url\":\"https://maps.zoho.com/\"},\"autoPickEnabled\":true,\"seasonal_theme\":{\"themes\":[{\"expiry_time\":\"1735583400000\",\"enabled\":true,\"type\":\"christmas\",\"start_time\":\"1734460200000\"},{\"expiry_time\":\"1730831340000\",\"enabled\":false,\"type\":\"diwali\",\"start_time\":\"1729405800000\"},{\"expiry_time\":\"1735842599000\",\"enabled\":false,\"type\":\"newyear\",\"start_time\":\"1735497001000\"}],\"enabled\":true},\"zldp\":\"K%2B9%2BgpxQQJ4DcKB2vR4NaR8ETX5ypvvPpfzBFMYcOjhcSaT%2BO5Prbg7fK4F9J5%2FtfreUag%2FGnDg%3D\"},\"vinfo\":{\"name\":\"Ced_shristi_final testing\",\"email\":\"zhaider@threecolts.com\",\"last_name\":\"Ced_shristi_final testing\"}}}"
+        }
+      ]
+    }
+  ]
+}

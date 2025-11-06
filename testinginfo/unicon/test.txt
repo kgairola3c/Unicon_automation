@@ -1,0 +1,9 @@
+6. Click on the three dots (ellipsis menu) under the "Actions" column,If successfully clicked, proceed,If not clickable or not found, return fail.
+7. Verify that the "Assign to" option is visible in the dropdown menu,If not found, return fail.
+8. Click on the "Assign to" option.
+9. Verify that a modal window appears for account assignment,If modal does not appear, return fail.
+10. Inside the modal, locate the available accounts for connected channels.
+11. Find the "TikTok US" account and select the first checkbox under it.
+12. Click the "Save" button in the modal.
+13. Verify that a toast message appears with the text: "Account assignment operation completed successfully.",If not shown, return fail.
+14. Verify that the "Channel" column for the product now displays "TikTok US",If it does, return pass Otherwise, return fail.

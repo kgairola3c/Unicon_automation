@@ -1,0 +1,6 @@
+Chain of thoughts:
+Follow prompt, run Playwright MCP and check for each step via MCP and write test code
+Once test completed run it and check if it works if fail fix it by folllwing the prompt
+After complete test script verify it using verifier MCP and fix the steps again by following the prompt
+Again run the test until it passes, so need to fix, run, verify until 100% test success
+Then create summary

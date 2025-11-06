@@ -1,0 +1,29 @@
+# Scenario: login_basic_flow
+
+## Test Steps:
+1. Navigate to the Unicon application URL
+2. Verify login page is displayed with email and password fields
+3. Enter valid email address in the email field
+4. Enter valid password in the password field
+5. Click the login/submit button
+6. Wait for successful login and redirection to dashboard
+7. Verify user is successfully logged in and dashboard is displayed
+8. Verify user session is maintained
+
+## Expected Results:
+- Login page loads correctly
+- Email and password fields are functional
+- Valid credentials allow successful login
+- User is redirected to dashboard after login
+- Dashboard displays correctly with user data
+- User session is established and maintained
+
+## Test Data:
+- Valid email: Will be entered manually during MCP testing
+- Valid password: Will be entered manually during MCP testing
+- Expected landing URL: https://unicon-stag.cifapps.com/panel/68b7f4413da9e530a8073cc2/dashboard
+
+## Notes:
+- This is a basic positive login flow test
+- Session state should be captured for reuse in other tests
+- Test should work across different browsers (Chromium, Firefox, WebKit)

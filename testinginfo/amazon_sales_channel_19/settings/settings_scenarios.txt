@@ -1,0 +1,11 @@
+# scenario: settings_check_notifications
+1. Navigate to https://admin.shopify.com/store/newstore-19june25/apps/amazon-sales-channel-1/panel/user/config/accounts
+2. On page load confirm the correct page by checking for a heading or text "Settings"
+3. You will find many tabs in this section, tabs like "Accounts", "Notifications", "Product Settings" etc.
+4. Verify if currently we are at "Notifications" tab or switch to "Notifications" tab
+5. Once switched confirm the correct section by validating the section heading or text as "Email Settings"
+6. Here you will find many toggle buttons find toggle with text "Alert for exceeding order limit", if found pass the case
+7. Try to enable/disable this option, when you try, a conceptual bar appears/popup in the page at the top, anywhere maybe inside the iframe or outside with two buttons available "Discard" and "Save", so look for that in the overall page not only at a particular section. If found mark case as success
+8. If step 7 gets successful, press "Save" to save the changes
+9. When the save is performed analyze which API is triggered with domain "https://amazon-sales-channel-app-backend.cifapps.com" and whether it gives and success or fail response
+10. If the steps are completed mark the test as done
